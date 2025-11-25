@@ -1,0 +1,5 @@
+{
+  "name": "PSU Pro Engineer",
+  "description": "An AI-powered electronics workbench for diagnosing Power Supply Units, finding schematics, and component-level repair guidance.",
+  "requestFramePermissions": []
+}
